@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.scss" />
+    <title>Vite + TS</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="container">
+        <nav class="navigation">
+          <section></section>
+          <section>
+            <button class="action-elem autorun-btn">
+              Autorun
+              <div></div>
+            </button>
+            <button class="action-elem reload-btn">
+              <img src="./public/reload.svg" alt="" />
+            </button>
+            <div>
+              <span>Theme: </span>
+              <select name="theme" id="theme" class="action-elem">
+                <option value="dracula">Dracula</option>
+                <option value="github-light">Github Light</option>
+              </select>
+            </div>
+          </section>
+        </nav>
+        <main>
+          <aside class="editor-container">
+            <div class="editor">
+              <div class="code-content"></div>
+            </div>
+            <div class="json-editor"></div>
+          </aside>
+          <aside class="preview">
+            <div class="iframe-cover"></div>
+            <iframe></iframe>
+          </aside>
+        </main>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

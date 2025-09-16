@@ -1,0 +1,19 @@
+{
+  "background": "#FFFFFF",
+  "foreground": "#2D2D2D",
+  "selection": "#D0E7FF",
+  "tag": "#005CC5",
+  "cursor": "#000000",
+  "keyword": "#D73A49",
+  "variableName": "#E36209",
+  "bracket": "#2D2D2D",
+  "function": "#6F42C1",
+  "string": "#032F62",
+  "key": "#22863A",
+  "number": "#005CC5",
+  "comment": "#6A737D",
+  "operator": "#D73A49",
+  "property": "#005CC5",
+  "cb": "#d52faf",
+  "ͼc": "#7c6fd6"
+}

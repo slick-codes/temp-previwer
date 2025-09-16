@@ -1,0 +1,19 @@
+{
+  "background": "#292A35",
+  "foreground": "#F6F6F5",
+  "selection": "#7C7F8A",
+  "tag": "#A7DFEF",
+  "cursor": "#f8f8f0",
+  "keyword": "#ff79c6",
+  "variableName": "#50fa7b",
+  "bracket": "#F6F6F5",
+  "function": "#50fa7b",
+  "string": "#f1fa8c",
+  "key": "#BAA0E8",
+  "number": "#bd93f9",
+  "comment": "#70747f",
+  "operator": "#ff79c6",
+  "property": "#8be9fd",
+  "cb": "#d52faf",
+  "ͼc": "#7c6fd6"
+}
